@@ -1,0 +1,7 @@
+Group	Species	Project	Run	Treatment	Replicate	Level	Time	Cultivar	Tissue	Stage	Genotype	Batch	Test	Design	DesignRef	DesignRed	Contrast
+1	Solanum lycopersicum	TEST01	SRR990001	None	1	L.0	T.0	alisa-craig	leaves	D.0	G.0	B.0	Wald	~ Treatment	Treatment(None)	DR.0	CT.0
+1	Solanum lycopersicum	TEST01	SRR990002	None	2	L.0	T.0	alisa-craig	leaves	D.0	G.0	B.0	Wald	~ Treatment	Treatment(None)	DR.0	CT.0
+1	Solanum lycopersicum	TEST01	SRR990003	None	3	L.0	T.0	alisa-craig	leaves	D.0	G.0	B.0	Wald	~ Treatment	Treatment(None)	DR.0	CT.0
+1	Solanum lycopersicum	TEST01	SRR990004	tomv	1	L.0	T.0	alisa-craig	leaves	D.0	G.0	B.0	Wald	~ Treatment	Treatment(None)	DR.0	CT.0
+1	Solanum lycopersicum	TEST01	SRR990005	tomv	2	L.0	T.0	alisa-craig	leaves	D.0	G.0	B.0	Wald	~ Treatment	Treatment(None)	DR.0	CT.0
+1	Solanum lycopersicum	TEST01	SRR990006	tomv	3	L.0	T.0	alisa-craig	leaves	D.0	G.0	B.0	Wald	~ Treatment	Treatment(None)	DR.0	CT.0

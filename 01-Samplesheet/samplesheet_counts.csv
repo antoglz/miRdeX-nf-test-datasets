@@ -1,0 +1,2 @@
+Id,File,Metadata,Genome,Group
+TEST01,https://raw.githubusercontent.com/antoglz/miRdeX-nf-test-datasets/main/03-Input/02-Count_matrices/TEST01_1.raw.tsv,https://raw.githubusercontent.com/antoglz/miRdeX-nf-test-datasets/main/02-Metadata/sly_m_TEST01.tsv,https://raw.githubusercontent.com/antoglz/miRdeX-nf-test-datasets/main/04-References/02-Genomes/sly_genome_test.fa,1
