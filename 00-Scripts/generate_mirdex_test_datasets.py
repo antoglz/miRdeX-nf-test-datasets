@@ -239,7 +239,7 @@ def create_directory_structure(repo_root: str) -> dict:
         'samplesheet':    os.path.join(repo_root, '01-Samplesheet'),
         'metadata':       os.path.join(repo_root, '02-Metadata'),
         'input_root':     os.path.join(repo_root, '03-Input'),
-        'libraries':      os.path.join(repo_root, '03-Input', '01-Libraries'),
+        'libraries':      os.path.join(repo_root, '03-Input', '01-Libraries', '01-Raw'),
         'count_matrices': os.path.join(repo_root, '03-Input', '02-Count_matrices'),
         'db_root':        os.path.join(repo_root, '04-References', '01-Databases'),
         'mirbase':        os.path.join(repo_root, '04-References', '01-Databases', 'miRBase'),
@@ -516,7 +516,7 @@ def build_inputs_and_metadata(dirs: dict, full_chrom: str,
                               mature_genomic_context: dict, base_url: str) -> None:
     '''
     This function generates:
-      1. Compressed FASTQ libraries (03-Input/01-Libraries/SRR99000*.fastq.gz)
+      1. Compressed FASTQ libraries (03-Input/01-Libraries/01-Raw/SRR99000*.fastq.gz)
       2. Raw count matrix (03-Input/02-Count_matrices/TEST01_1.raw.tsv)
       3. Project metadata table (02-Metadata/sly_m_TEST01.tsv)
       4. Standard samplesheet (01-Samplesheet/samplesheet.csv)
@@ -589,7 +589,7 @@ def build_inputs_and_metadata(dirs: dict, full_chrom: str,
         all_valid_seqs.update(seq_counter.keys())
 
         # 4. Write compressed FASTQ library
-        fq_rel = f'03-Input/01-Libraries/{run_id}.fastq.gz'
+        fq_rel = f'03-Input/01-Libraries/01-Raw/{run_id}.fastq.gz'
         fq_path = os.path.join(dirs['libraries'], f'{run_id}.fastq.gz')
         with gzip.open(fq_path, 'wt') as f_fq:
             for i, (r_seq, q_str) in enumerate(reads, start=1):
